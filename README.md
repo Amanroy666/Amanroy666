@@ -50,6 +50,22 @@
 
 ---
 
+## ⭐ Flagship Open-Source Project
+
+### 🔎 [VectorForge](https://github.com/Amanroy666/vectorforge) — a vector search engine built from first principles
+**Tech**: Python, NumPy, SciPy, FastAPI, MCP, Docker, Kubernetes, GitHub Actions
+
+HNSW, IVF, product quantisation, BM25 and a contrastively-trained dual encoder, built from scratch and benchmarked against FAISS with a dev/test protocol, bootstrap CIs and significance tests.
+- **Hybrid retrieval** (BM25 + fine-tuned dual encoder): MRR@10 **0.592 vs 0.564** for tuned BM25 (*p* = 0.015), Hit@10 **0.918**
+- **Dual encoder** trained with hand-derived InfoNCE gradients (gradient-checked): dense MRR **+35%** over LSA
+- **HNSW** recall matches FAISS at equal parameters. Diffing against FAISS also found and fixed a 4-point recall plateau.
+- **IVF-PQ** at **32× compression**, recovered to 0.988 recall with exact re-ranking
+- Served via a **REST API** and an **MCP server** for AI agents, with containerised, stateless replicas and CI on Python 3.10–3.13
+
+📄 [Analysis write-up](https://github.com/Amanroy666/vectorforge/blob/main/docs/ANALYSIS.md)
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🏢 **Enterprise Projects**
